@@ -29,8 +29,7 @@ This project presents an interactive IPL Analysis Dashboard developed using Powe
 ---
 
 ## 📷 Dashboard Preview
-
-![Dashboard](Screenshot 2026-05-29 204232.png)
+![IPL Dashboard](Screenshot%202026-05-29%20204232.png)
 
 ## 📂 Files
 
